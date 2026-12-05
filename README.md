@@ -1,5 +1,7 @@
 # Jokhim — NIFTY 50 Portfolio Risk Desk
 
+**Live App:** [jokhim-risk-desk.streamlit.app](https://jokhim-risk-desk.streamlit.app/)
+
 **Jokhim** is a Streamlit web application for analysing the downside risk of Indian NSE (NIFTY 50) stock portfolios using live market data, historical simulation, backtesting, and bootstrap forecasting.
 
 > *"How much can this money lose? A risk desk for NSE stocks"*
@@ -57,6 +59,8 @@ streamlit run app.py
 ---
 
 ## Deploy on Streamlit Community Cloud
+
+Deployed at: **[https://jokhim-risk-desk.streamlit.app/](https://jokhim-risk-desk.streamlit.app/)**
 
 1. Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub and click **Create app**.
 2. Choose this repository (`Arshitraj-123/Jokhim-financial-risk-analysis-of-NSE-stocks`) and branch (`main`).
